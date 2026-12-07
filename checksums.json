@@ -1,1 +1,44 @@
-{"checksums":[{"file":"Asylum.zip","sha256":"fc9c28b0c050a562c10f5ede6cc969bb4026f9bcdcb13e515ea09ac00ecf1e71"},{"file":"Blut und Schnee.zip","sha256":"a72902359110e765255027bbef266ed5dac44e06ac94d1837821f79e3b8eba43"},{"file":"Nacht der Untoten.zip","sha256":"b9662421e12c7fbd104d70a129a631c6771b70dfebc87c4b54edecae9562a7ee"},{"file":"zr_the_facility.zip","sha256":"fb3cf4059dc31ec52e22374f3dd667375ec446008dd97e995eee8c91389f9579"},{"file":"zr_stratholme.zip","sha256":"f91500d46c53c1ce349b2a824a374737430db87fb5ffa7cc9473872c3d116d62"},{"file":"zr_nacht.zip","sha256":"4a4cd08f6a2756128f330dfc99c27f834556e2f29b625221745651fcd3646cff"},{"file":"zr_asylum.zip","sha256":"5aa95dd84a92ac3d85274967006e5f64863c46cd31e8ffd92104461b892dd1c3"},{"file":"zr_blut_und_schnee.zip","sha256":"fa580eab7ef9b539ca7a97916766d7bb00f7bf61ad482e3d9440d6bc27785fc8"}]}
+{
+  "checksums": [
+    {
+      "file": "Asylum.zip",
+      "sha256": "fc9c28b0c050a562c10f5ede6cc969bb4026f9bcdcb13e515ea09ac00ecf1e71"
+    },
+    {
+      "file": "Blut und Schnee.zip",
+      "sha256": "a72902359110e765255027bbef266ed5dac44e06ac94d1837821f79e3b8eba43"
+    },
+    {
+      "file": "Nacht der Untoten.zip",
+      "sha256": "b9662421e12c7fbd104d70a129a631c6771b70dfebc87c4b54edecae9562a7ee"
+    },
+    {
+      "file": "zr_the_facility.zip",
+      "sha256": "fb3cf4059dc31ec52e22374f3dd667375ec446008dd97e995eee8c91389f9579"
+    },
+    {
+      "file": "zr_stratholme.zip",
+      "sha256": "f91500d46c53c1ce349b2a824a374737430db87fb5ffa7cc9473872c3d116d62"
+    },
+    {
+      "file": "zr_nacht.zip",
+      "sha256": "4a4cd08f6a2756128f330dfc99c27f834556e2f29b625221745651fcd3646cff"
+    },
+    {
+      "file": "zr_asylum.zip",
+      "sha256": "5aa95dd84a92ac3d85274967006e5f64863c46cd31e8ffd92104461b892dd1c3"
+    },
+    {
+      "file": "zr_blut_und_schnee.zip",
+      "sha256": "fa580eab7ef9b539ca7a97916766d7bb00f7bf61ad482e3d9440d6bc27785fc8"
+    },
+    {
+      "file": "zr_theater.zip",
+      "sha256": "3d6f1d8941a05d38fa993c2a6522adb81f3e2bd683e6705f511c93edb7509fd3"
+    },
+    {
+      "file": "zr_return_to_asylum.zip",
+      "sha256": "ce8193ae4c88cc81b8ea27a584b8e3f6784417754a23f9bc4d3820c508f4683f"
+    }
+  ]
+}

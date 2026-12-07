@@ -1,1 +1,168 @@
-{"maps":[{"id":"zr_nacht","name":"Nacht der Untoten","version":"1.2.1","game_version":"1.20.1","zr_version":"26.*","author":"Official","tags":["classic","cqc","survival"],"description":"The original zombie survival map. Survive endless waves of the undead!","image_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_nacht-v1.1.1/nacht.jpg","download_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_nacht-v1.2.1/zr_nacht.zip","sha256":"4a4cd08f6a2756128f330dfc99c27f834556e2f29b625221745651fcd3646cff","reviews":[],"mods":[],"gunpacks":[]},{"id":"zr_asylum","name":"Asylum","version":"1.2.0","game_version":"1.20.1","zr_version":"26.*","author":"Official","tags":["asylum","horror","verruckt"],"description":"A twisted asylum inspired by Verruckt. Navigate through dark corridors and insane experiments!","image_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_asylum-v1.1.0/2026-04-03_17.56.26.png","download_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_asylum-v1.2.0/zr_asylum.zip","sha256":"5aa95dd84a92ac3d85274967006e5f64863c46cd31e8ffd92104461b892dd1c3","reviews":[],"mods":[],"gunpacks":[]},{"id":"zr_blut_und_schnee","name":"Blut und Schnee","version":"1.3.0","game_version":"1.20.1","zr_version":"26.*","author":"Official","tags":["nazi","chalet","ww2"],"description":"A Nazi chalet in the frozen Alps. Fight the undead in blood-stained snow during WWII!","image_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_blut_und_schnee-v1.1.1/2026-04-03_18.00.20.png","download_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_blut_und_schnee-v1.3.0/zr_blut_und_schnee.zip","sha256":"fa580eab7ef9b539ca7a97916766d7bb00f7bf61ad482e3d9440d6bc27785fc8","reviews":[{"user_id":"minecraft:c0bbf1211e7c485d86e3773e1550f101","user":"Neidolit","stars":5,"comment":"","date":"2026-10-25","platform":"minecraft"},{"user_id":"minecraft:1d9aab01178d454cad3d99e0ba63bcff","user":"pirominecraft","stars":5,"comment":"","date":"2026-10-26","platform":"minecraft"}],"mods":[],"gunpacks":[]},{"id":"zr_the_facility","name":"The Facility","version":"1.0.3","game_version":"1.20.1","zr_version":"26.*","author":"Official","tags":["concrete","basic","survival"],"description":"An abandoned industrial complex overrun by the undead. Once used for unknown operations, it is now a decaying maze of concrete, rust, and darkness. Survive the waves, explore the facility, and uncover what really happened here.","image_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_the_facility-v1.0.1/2026-04-03_23.59.49.png","download_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_the_facility-v1.0.3/zr_the_facility.zip","sha256":"fb3cf4059dc31ec52e22374f3dd667375ec446008dd97e995eee8c91389f9579","reviews":[],"mods":[],"gunpacks":[]},{"id":"zr_stratholme","name":"Stratholme","version":"1.0.2","game_version":"1.20.1","zr_version":"26.7.1","author":"Official","description":"Stratholme was once the jewel of northern Lordaeron, but today it is remembered for its harrowing fall to ruin. It was here that Prince Arthas turned his back on the noble paladin Uther Lightbringer, slaughtering countless residents believed to be infected with the horrific plague of undeath. Ever since, cursed Stratholme has been marred by death, betrayal, and hopelessness.","tags":["warcraft","quests","hard"],"mods":[],"gunpacks":[],"reviews":[],"sha256":"f91500d46c53c1ce349b2a824a374737430db87fb5ffa7cc9473872c3d116d62","download_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.2/zr_stratholme.zip","image_url":"https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.0/cover.png"}],"config":{"blacklist":[],"upload_lock":false,"upload_lock_reason":"Maintenance in progress.","manual_validation":false}}
+{
+  "maps": [
+    {
+      "id": "zr_nacht",
+      "name": "Nacht der Untoten",
+      "version": "1.2.1",
+      "game_version": "1.20.1",
+      "zr_version": "26.*",
+      "author": "Official",
+      "tags": [
+        "classic",
+        "cqc",
+        "survival"
+      ],
+      "description": "The original zombie survival map. Survive endless waves of the undead!",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_nacht-v1.1.1/nacht.jpg",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_nacht-v1.2.1/zr_nacht.zip",
+      "sha256": "4a4cd08f6a2756128f330dfc99c27f834556e2f29b625221745651fcd3646cff",
+      "reviews": [],
+      "mods": [],
+      "gunpacks": []
+    },
+    {
+      "id": "zr_asylum",
+      "name": "Asylum",
+      "version": "1.2.0",
+      "game_version": "1.20.1",
+      "zr_version": "26.*",
+      "author": "Official",
+      "tags": [
+        "asylum",
+        "horror",
+        "verruckt"
+      ],
+      "description": "A twisted asylum inspired by Verruckt. Navigate through dark corridors and insane experiments!",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_asylum-v1.1.0/2026-04-03_17.56.26.png",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_asylum-v1.2.0/zr_asylum.zip",
+      "sha256": "5aa95dd84a92ac3d85274967006e5f64863c46cd31e8ffd92104461b892dd1c3",
+      "reviews": [],
+      "mods": [],
+      "gunpacks": []
+    },
+    {
+      "id": "zr_blut_und_schnee",
+      "name": "Blut und Schnee",
+      "version": "1.3.0",
+      "game_version": "1.20.1",
+      "zr_version": "26.*",
+      "author": "Official",
+      "tags": [
+        "nazi",
+        "chalet",
+        "ww2"
+      ],
+      "description": "A Nazi chalet in the frozen Alps. Fight the undead in blood-stained snow during WWII!",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_blut_und_schnee-v1.1.1/2026-04-03_18.00.20.png",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_blut_und_schnee-v1.3.0/zr_blut_und_schnee.zip",
+      "sha256": "fa580eab7ef9b539ca7a97916766d7bb00f7bf61ad482e3d9440d6bc27785fc8",
+      "reviews": [
+        {
+          "user_id": "minecraft:c0bbf1211e7c485d86e3773e1550f101",
+          "user": "Neidolit",
+          "stars": 5,
+          "comment": "",
+          "date": "2026-10-25",
+          "platform": "minecraft"
+        },
+        {
+          "user_id": "minecraft:1d9aab01178d454cad3d99e0ba63bcff",
+          "user": "pirominecraft",
+          "stars": 5,
+          "comment": "",
+          "date": "2026-10-26",
+          "platform": "minecraft"
+        }
+      ],
+      "mods": [],
+      "gunpacks": []
+    },
+    {
+      "id": "zr_the_facility",
+      "name": "The Facility",
+      "version": "1.0.3",
+      "game_version": "1.20.1",
+      "zr_version": "26.*",
+      "author": "Official",
+      "tags": [
+        "concrete",
+        "basic",
+        "survival"
+      ],
+      "description": "An abandoned industrial complex overrun by the undead. Once used for unknown operations, it is now a decaying maze of concrete, rust, and darkness. Survive the waves, explore the facility, and uncover what really happened here.",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_the_facility-v1.0.1/2026-04-03_23.59.49.png",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_the_facility-v1.0.3/zr_the_facility.zip",
+      "sha256": "fb3cf4059dc31ec52e22374f3dd667375ec446008dd97e995eee8c91389f9579",
+      "reviews": [],
+      "mods": [],
+      "gunpacks": []
+    },
+    {
+      "id": "zr_stratholme",
+      "name": "Stratholme",
+      "version": "1.0.2",
+      "game_version": "1.20.1",
+      "zr_version": "26.7.1",
+      "author": "Official",
+      "description": "Stratholme was once the jewel of northern Lordaeron, but today it is remembered for its harrowing fall to ruin. It was here that Prince Arthas turned his back on the noble paladin Uther Lightbringer, slaughtering countless residents believed to be infected with the horrific plague of undeath. Ever since, cursed Stratholme has been marred by death, betrayal, and hopelessness.",
+      "tags": [
+        "warcraft",
+        "quests",
+        "hard"
+      ],
+      "mods": [],
+      "gunpacks": [],
+      "reviews": [],
+      "sha256": "f91500d46c53c1ce349b2a824a374737430db87fb5ffa7cc9473872c3d116d62",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.2/zr_stratholme.zip",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.0/cover.png"
+    },
+    {
+      "id": "zr_theater",
+      "name": "Kino der Toten",
+      "version": "1.0.0",
+      "game_version": "1.20.1",
+      "zr_version": "26.9",
+      "author": "Official",
+      "tags": [
+        "classic",
+        "theater",
+        "survival",
+        "black-ops"
+      ],
+      "description": "Battle the undead in this theatrical installment of \"Zombies\". New twists and clues could uncover the final plan. It's show time!",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_theater-v1.0.0/cover.png",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_theater-v1.0.0/zr_theater.zip",
+      "sha256": "3d6f1d8941a05d38fa993c2a6522adb81f3e2bd683e6705f511c93edb7509fd3",
+      "reviews": [],
+      "mods": [],
+      "gunpacks": []
+    },
+    {
+      "id": "zr_return_to_asylum",
+      "name": "Return to Asylum",
+      "version": "1.0.0",
+      "game_version": "1.20.1",
+      "zr_version": "26.9",
+      "author": "Official",
+      "tags": [
+        "asylum",
+        "quests",
+        "secrets"
+      ],
+      "description": "Return to the abandoned asylum. Explore its sealed wings, uncover the experiments left behind and survive a new outbreak.",
+      "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_return_to_asylum-v1.0.0/cover.png",
+      "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_return_to_asylum-v1.0.0/zr_return_to_asylum.zip",
+      "sha256": "ce8193ae4c88cc81b8ea27a584b8e3f6784417754a23f9bc4d3820c508f4683f",
+      "reviews": [],
+      "mods": [],
+      "gunpacks": []
+    }
+  ],
+  "config": {
+    "blacklist": [],
+    "upload_lock": false,
+    "upload_lock_reason": "Maintenance in progress.",
+    "manual_validation": false
+  }
+}
