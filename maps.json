@@ -109,9 +109,9 @@
         {
             "id": "zr_stratholme",
             "name": "Stratholme",
-            "version": "1.0.2",
+            "version": "1.0.3",
             "game_version": "1.20.1",
-            "zr_version": "26.7.1",
+            "zr_version": "26.9",
             "author": "Official",
             "description": "Stratholme was once the jewel of northern Lordaeron, but today it is remembered for its harrowing fall to ruin. It was here that Prince Arthas turned his back on the noble paladin Uther Lightbringer, slaughtering countless residents believed to be infected with the horrific plague of undeath. Ever since, cursed Stratholme has been marred by death, betrayal, and hopelessness.",
             "tags": [
@@ -122,8 +122,8 @@
             "mods": [],
             "gunpacks": [],
             "reviews": [],
-            "sha256": "f91500d46c53c1ce349b2a824a374737430db87fb5ffa7cc9473872c3d116d62",
-            "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.2/zr_stratholme.zip",
+            "sha256": "df7ccf81b4d142ca021e3dcb0c068663b65e2d8f67b533b9b514c702870f4c62",
+            "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.3/zr_stratholme.zip",
             "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_stratholme-v1.0.0/cover.png"
         },
         {
