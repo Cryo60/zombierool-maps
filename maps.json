@@ -143,7 +143,16 @@
             "image_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_theater-v1.0.0/cover.png",
             "download_url": "https://github.com/Cryo60/zombierool-maps/releases/download/zr_theater-v1.0.0/zr_theater.zip",
             "sha256": "3d6f1d8941a05d38fa993c2a6522adb81f3e2bd683e6705f511c93edb7509fd3",
-            "reviews": [],
+            "reviews": [
+                {
+                    "user_id": "minecraft:213d404131334ef5890068bd3ea93a22",
+                    "user": "Vort3xByte",
+                    "stars": 5,
+                    "comment": "amazing. just like original",
+                    "date": "2026-12-11",
+                    "platform": "minecraft"
+                }
+            ],
             "mods": [],
             "gunpacks": []
         },
